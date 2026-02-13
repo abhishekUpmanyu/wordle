@@ -1,0 +1,25 @@
+.letter {
+  width: 48px;
+  height: 48px;
+  border: solid 1px black;
+  border-radius: 4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.neutral-letter {
+  background-color: white;
+}
+
+.wrong-letter {
+  background-color: lightgrey;
+}
+
+.partially-correct-letter {
+  background-color: lightyellow;
+}
+
+.correct-letter {
+  background-color: lightgreen;
+}

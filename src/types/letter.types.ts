@@ -1,0 +1,10 @@
+const LETTER_TYPE = {
+  NEUTRAL: 'NEUTRAL',
+  WRONG: 'WRONG',
+  PARTIALLY_CORRECT: 'PARTIALLY_CORRECT',
+  CORRECT: 'CORRECT',
+};
+
+type LETTER_TYPE = (typeof LETTER_TYPE)[keyof typeof LETTER_TYPE]
+
+export default LETTER_TYPE;
